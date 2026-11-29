@@ -1,5 +1,9 @@
 # NeetcodeRoadmap Python Problem Solutions
 
+> **Status:** Study log, not maintained.
+>
+> **Family:** Study
+
 This repository contains Python solutions to problems from NeetcodeRoadmap. It utilizes pipenv for managing dependencies.
 
 ## Installation
